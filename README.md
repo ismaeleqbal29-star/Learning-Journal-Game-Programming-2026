@@ -59,3 +59,6 @@ It is currently half past midnight and I decided that before I go to bed, I will
 - [x] blocks breaking on impact working
 - [x] need to figure out how to make them break only when specific conditions are met.
 - [x] need to add Documentation explaining the script and need to update the documentation for the timer and make sure everything is organised accordingly.
+
+## 06/12/2026
+Today I began work on my `Sprite-Attribute Swapper` and I haven't done much with it but I wanted to write down before I forgot that while trying to create a new Unity project connected to GitHub, it wouldn't connect. It then asked me to change from osxkeychain to git credential manager, which i'm not sure why, but then when I did that, it asked for my GitHub token again which I put in and then finally it worked. But it was very strange so I wanted to note it down before I forget, who knows, this might fix my problems with GitHub Desktop, hopefully.
