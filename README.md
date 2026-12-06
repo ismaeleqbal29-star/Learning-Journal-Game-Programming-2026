@@ -60,5 +60,8 @@ It is currently half past midnight and I decided that before I go to bed, I will
 - [x] need to figure out how to make them break only when specific conditions are met.
 - [x] need to add Documentation explaining the script and need to update the documentation for the timer and make sure everything is organised accordingly.
 
-## 06/12/2026
+## 06/12/2026 - pt.1
 Today I began work on my `Sprite-Attribute Swapper` and I haven't done much with it but I wanted to write down before I forgot that while trying to create a new Unity project connected to GitHub, it wouldn't connect. It then asked me to change from osxkeychain to git credential manager, which i'm not sure why, but then when I did that, it asked for my GitHub token again which I put in and then finally it worked. But it was very strange so I wanted to note it down before I forget, who knows, this might fix my problems with GitHub Desktop, hopefully.
+
+## 06/12/2026 - pt.2
+After helping out with something at home, I went back to work, trying to figure out how to make the sprite swapper work, I knew that it had something to do with `UnityEvents` specifically `UnityStringEvents` however, I could not figure out how to make it work, I have done something with it but I don't really know what I am doing, I tried to do something similar with the other scripts using Unity Events but I can't figure it out, I am going to take a break on it for a bit and when I come back i'll either keep working on it or move on to my last component. I was originally going to make a camera component but I have decided to pivot and make a player movement script because it will work out better for when I combine all of the components together, it makes sense to have a player that can move because I can then demonstrate the breakable blocks, the sprite swapper changing the attributes and the timer tying it all together. Just makes more sense for what I have to do.
