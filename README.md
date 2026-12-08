@@ -79,3 +79,5 @@ Turns out the thing that was broken that stopped the jump from jumping was becau
 I have finished the sprite/attribute swapper with some help from Paul, the script uses `Unity Events` and the `Sprite Renderer` to change the sprites and then also change the speed and jump height. It turns out I was over complicating the process to make this work but I actually got quite far with changing the sprite by myself, I was kinda able to figure out how to make slots for more sprites, I was just having trouble with referencing the `Sprite Renderer` but then Paul showed I was over complicating it. Doing this component has helped me to understand how `Unity Events` work better.
 
 Paul also showed me how to fix my `GitHub` issue, turns out I was not opening the project from GitHub but from Unity which is why GitHub wasn't updating, very glad that has been fixed, also helped me remember how to add formulas to `Google Sheets` so I could calculate the amount of time I spent on stuff in my work log.
+
+I am also most probably going to restructure my `Documentation` for all of my components
