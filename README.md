@@ -72,5 +72,10 @@ Started working on the player movement, and decided to follow what Paul did, to 
 ## 08/12/2026 - pt.1
 it is currently about 2-3 in the morning but i wanted to try and figure out the player movement again because if I could get that working without Paul's help then I could focus and asking him about the player swapper, this time i followed his other video on the player and animator script, did't put any of the animation part in as I was only focused on the movement. I managed to get the jump and moving working this time, I still don't know what went wrong the first time and then I was trying to fix the jumping so I don't keep jumping infinitely to the moon but that broke the jumping so small thing to ask Paul tomorrow, or should I say later today. But very happy about getting some sort of movement fixed, but definitely need to ask Paul for help on the sprite swapper, hopefully I can be done with Game Programming sometime this week so I can focus on OMA. 
 
-## 08/12/2026- pt.2
+## 08/12/2026 - pt.2
 Turns out the thing that was broken that stopped the jump from jumping was because I wrote `OnCollider2D` as opposed to `OnCollision2D`. That was the only thing that was broken, so it now works, I just have to do documentation and then finally do the sprite swapper and then put it all together and I will be done, do need to remember to record the components as well.
+
+## 08/12/2026 - pt.3
+I have finished the sprite/attribute swapper with some help from Paul, the script uses `Unity Events` and the `Sprite Renderer` to change the sprites and then also change the speed and jump height. It turns out I was over complicating the process to make this work but I actually got quite far with changing the sprite by myself, I was kinda able to figure out how to make slots for more sprites, I was just having trouble with referencing the `Sprite Renderer` but then Paul showed I was over complicating it. Doing this component has helped me to understand how `Unity Events` work better.
+
+Paul also showed me how to fix my `GitHub` issue, turns out I was not opening the project from GitHub but from Unity which is why GitHub wasn't updating, very glad that has been fixed, also helped me remember how to add formulas to `Google Sheets` so I could calculate the amount of time I spent on stuff in my work log.
