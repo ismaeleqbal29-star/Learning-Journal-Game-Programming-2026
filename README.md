@@ -89,3 +89,6 @@ Then on the way home, I was thinking about it and looked up some resources on ho
 
 ## 10/12/2026
 Another update from an unholy hour or morning but I quickly coded a follow camera using Paul's video, just because it will be useful to me in the long run and I want to include it in the prototype game for submission. Thankfully didn't have any issues come up, it worked as expected. I also finished the documentation for the day night timer at some point between last entry and this one, not entirely sure when but that one is done.
+
+## 11-12/12/2026
+Mainly did documentation today, finished for the breakable blocks and now also for the player movement. I have also been writing a more in depth look at the code describing what each bit does, it helps me get a better understanding of the code and hopefully will help anyone else who reads it. I am also kinda toying with making another simple component even though I have made four I need plus the character swapper I made to help Zak and the camera follow script, I still kinda want to do more, I am really enjoying coding and this would help with the prototype, I might do it but right now I need to go to bed, as it is 3am right now
