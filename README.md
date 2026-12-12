@@ -92,3 +92,6 @@ Another update from an unholy hour of morning but I quickly coded a follow camer
 
 ## 11-12/12/2026
 Mainly did documentation today, finished for the breakable blocks and now also for the player movement. I have also been writing a more in depth look at the code describing what each bit does, it helps me get a better understanding of the code and hopefully will help anyone else who reads it. I am also kinda toying with making another simple component even though I have made four I need plus the character swapper I made to help Zak and the camera follow script, I still kinda want to do more, I am really enjoying coding and this would help with the prototype, I might do it but right now I need to go to bed, as it is 3am right now
+
+## 12/12/2026
+Worked on Documentation for sprite swapper, due to how I did two of the components, I am having to write two documentations for each one, one of the docs is an in depth guide to the code and exactly what I did and the other is more of a set of instructions type of doc like how Paul showed us which is fine, I enjoy writing documentation as it helps me understand the code better, and I feel it shows a deeper understanding of the code that I am writing.
