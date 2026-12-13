@@ -101,3 +101,6 @@ I have finally finished all of the documentation for all four of the main compon
 
 ## 13/12/2026
 Decided to add a simple documentation to the character swapper component I made to help Zak, and to also further my knowledge, I don't know if I am going to submit it but I want it to be ready for if I do, I think that is going to be it for tonight, I am tired and I need to be getting some rest, but tomorrow what i am most likely going to do is add documentation for the Camera follow script, probably quickly put together the death respawn component and then put everything together, ready for next week.
+
+## 13/12/2026
+Completed the documentation for the camera follow component and then quickly put together a death respawn component by following this tutorial [Checkpoints and Respawning](https://www.youtube.com/watch?v=W7UGintd7ek), and I also started on the documentation for it as well, should be done with that today, then the last few things I need to do is put everything together, and record videos of everything working and prep everything for submission.
