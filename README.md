@@ -95,3 +95,6 @@ Mainly did documentation today, finished for the breakable blocks and now also f
 
 ## 12/12/2026
 Worked on Documentation for sprite swapper, due to how I did two of the components, I am having to write two documentations for each one, one of the docs is an in depth guide to the code and exactly what I did and the other is more of a set of instructions type of doc like how Paul showed us which is fine, I enjoy writing documentation as it helps me understand the code better, and I feel it shows a deeper understanding of the code that I am writing.
+
+## 12-13/12/2026
+I have finally finished all of the documentation for all four of the main components, now the final thing to do would be to add them all into the prototype game, however before I do that, I think I will add basic documentation to the extra components I made as well as make one more component as it is a very simple one, I want to make a Death Respawn component, which won't be too hard as I have found a good tutorial which is very simple.
