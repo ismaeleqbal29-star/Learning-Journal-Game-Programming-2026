@@ -98,3 +98,6 @@ Worked on Documentation for sprite swapper, due to how I did two of the componen
 
 ## 12-13/12/2026
 I have finally finished all of the documentation for all four of the main components, now the final thing to do would be to add them all into the prototype game, however before I do that, I think I will add basic documentation to the extra components I made as well as make one more component as it is a very simple one, I want to make a Death Respawn component, which won't be too hard as I have found a good tutorial which is very simple.
+
+## 13/12/2026
+Decided to add a simple documentation to the character swapper component I made to help Zak, and to also further my knowledge, I don't know if I am going to submit it but I want it to be ready for if I do, I think that is going to be it for tonight, I am tired and I need to be getting some rest, but tomorrow what i am most likely going to do is add documentation for the Camera follow script, probably quickly put together the death respawn component and then put everything together, ready for next week.
