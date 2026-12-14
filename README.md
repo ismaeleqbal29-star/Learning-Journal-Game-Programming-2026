@@ -106,4 +106,4 @@ Decided to add a simple documentation to the character swapper component I made 
 Completed the documentation for the camera follow component and then quickly put together a death respawn component by following this tutorial [Checkpoints and Respawning](https://www.youtube.com/watch?v=W7UGintd7ek), and I also started on the documentation for it as well, should be done with that today, then the last few things I need to do is put everything together, and record videos of everything working and prep everything for submission.
 
 ## 14/12/2026
-I have completed the documentation for the death respawn component, now all that is left to do is make the prototype game and record the videos and prep, as mentioned before.
+I have completed the documentation for the death respawn component, now all that is left to do is make the prototype game and record the videos and prep, as mentioned before. I am really enjoying this module, it was hard at first, but as I have gotten further into it, I am enjoying myself more and more to the point where I have to stop myself from doing too many components and focus on my final module, 3D modeling.
