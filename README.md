@@ -117,6 +117,3 @@ So I came into Uni and asked Paul for some help with debugging the prototype to 
 I then looked at how to fix the attribute swapper, again we used a `Debug.Log` to see if the function was calling correctly and found that it was setting the attributes of the character to be the wolf all the time, it turns out I used the wrong function in the Unity Event, I was supposed to use the dynamic floats as opposed to floats that allow me to add a value.
 
 Now that I have finished debugging that, all I have left to do is record the components and demo, and prep for submission, also I want to update my documentation with images and fix the `[Note]` thing I have in the documentation.
-
->[!Note]
->Testing to see if this works
