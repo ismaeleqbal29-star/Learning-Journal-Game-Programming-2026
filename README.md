@@ -118,5 +118,5 @@ I then looked at how to fix the attribute swapper, again we used a `Debug.Log` t
 
 Now that I have finished debugging that, all I have left to do is record the components and demo, and prep for submission, also I want to update my documentation with images and fix the `[Note]` thing I have in the documentation.
 
-[!Note]
-Testing to see if this works
+>[!Note]
+>Testing to see if this works
