@@ -119,3 +119,6 @@ I then looked at how to fix the attribute swapper, again we used a `Debug.Log` t
 Now that I have finished debugging that, all I have left to do is record the components and demo, and prep for submission, also I want to update my documentation with images and fix the `[Note]` thing I have in the documentation.
 
 Just finished updating all my documentations so that the `Notes` work turns out I needed `!` and a `>` in order for it to work and I added images to all of my docs as well.
+
+## 16/12/2026
+Just Finished recording demo videos for all of my components, and I have put the packages into a google drive, now I just need to make my repositories public and put all of the links into a document for sending
